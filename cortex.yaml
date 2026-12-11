@@ -30,15 +30,15 @@ info:
     ingress: internal-and-cloud-load-balancing
     serviceAccount: checkout-api@acme-payments-prod.iam.gserviceaccount.com
     environment: production
-  x-cortex-gcp:
-    resources:
-      - resourceName: us-central1/checkout-api
-        projectId: acme-payments-prod
-        resourceType: run
-  x-cortex-git:
-    github:
-      repository: acme/checkout-api
-      basepath: /
+  # x-cortex-gcp:
+  #   resources:
+  #     - resourceName: us-central1/checkout-api
+  #       projectId: acme-payments-prod
+  #       resourceType: run
+  # x-cortex-git:
+  #   github:
+  #     repository: acme/checkout-api
+  #     basepath: /
   x-cortex-dependency:
     - tag: payments-service
     - tag: cart-db-cloudsql
