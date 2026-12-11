@@ -1,6 +1,6 @@
 openapi: 3.0.1
 info:
-  title: Checkout API (Cloud Run)
+  title: Checkout API
   description: Handles cart checkout and payment handoff. Deployed as a Cloud Run service in us-central1.
   x-cortex-tag: checkout-api-cloudrun
   x-cortex-type: cloud-run-service
