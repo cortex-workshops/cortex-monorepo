@@ -39,9 +39,9 @@ info:
   #   github:
   #     repository: acme/checkout-api
   #     basepath: /
-  x-cortex-dependency:
-    - tag: payments-service
-    - tag: cart-db-cloudsql
+  # x-cortex-dependency:
+  #   - tag: payments-service
+  #   - tag: cart-db-cloudsql
   x-cortex-slack:
     channels:
       - name: payments-platform-alerts
